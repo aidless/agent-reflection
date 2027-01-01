@@ -1,3 +1,4 @@
 # 运行期依赖：Agent 本身只用标准库（urllib/json），下面两个用于判定与出图
 pytest>=8.0
-matplotlib>=3.11.2
+matplotlib>=3.7; python_version < "3.11"
+matplotlib>=3.11.2; python_version >= "3.11"
